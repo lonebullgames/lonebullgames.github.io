@@ -237,3 +237,21 @@ main, footer { position: relative; z-index: 1; }
   .mod { grid-template-columns: 1fr; }
   .mod-video { max-width: 280px; margin: 0 auto; }
 }
+
+/* 12 dil seçici */
+.dil { align-items: center; gap: 4px; padding: 0 10px 0 10px; height: 36px; background: rgba(255, 255, 255, 0.03); }
+.dil-ikon { font-size: 15px; line-height: 1; }
+.dil select {
+  appearance: none; -webkit-appearance: none; background: transparent; border: 0; color: var(--yazi);
+  font: inherit; font-size: 14px; font-weight: 600; padding: 6px 16px 6px 2px; cursor: pointer; outline: none;
+  background-image: linear-gradient(45deg, transparent 50%, var(--altin2) 50%), linear-gradient(135deg, var(--altin2) 50%, transparent 50%);
+  background-position: right 5px center, right 0 center; background-size: 5px 5px, 5px 5px; background-repeat: no-repeat;
+  max-width: 150px;
+}
+.dil select option { background: #181126; color: #f3ece4; }
+[dir="rtl"] .dil select { padding: 6px 2px 6px 16px; background-position: left 0 center, left 5px center; }
+[dir="rtl"] .oyun .logo { margin: 0 -6px 6px 0; }
+@media (max-width: 520px) {
+  .menu a[href="privacy.html"] { display: none; }
+  .dil select { max-width: 110px; font-size: 13px; }
+}

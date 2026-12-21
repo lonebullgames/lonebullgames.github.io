@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261221">
+<link rel="stylesheet" href="style.css?v=20261221b">
 </head>
 <body>
 <canvas id="gok" aria-hidden="true"></canvas>
@@ -27,10 +27,10 @@
     <a class="marka" href="./"><img src="img/amblem_buyuk.webp" alt=""><span>LONE <b>BULL</b> GAMES</span></a>
     <nav class="menu">
       <a class="gizle" href="#thunderburst">ThunderBurst</a>
-      <a class="gizle" href="#online"><span data-dil="en">Online</span><span data-dil="tr">Online</span></a>
-      <a class="gizle" href="#hikaye"><span data-dil="en">Story</span><span data-dil="tr">Hikâye</span></a>
-      <a href="privacy.html"><span data-dil="en">Privacy</span><span data-dil="tr">Gizlilik</span></a>
-      <div class="dil"><button data-sec="en">EN</button><button data-sec="tr">TR</button></div>
+      <a class="gizle" href="#online" data-i="nav_online">Online</a>
+      <a class="gizle" href="#hikaye" data-i="nav_story">Story</a>
+      <a href="privacy.html" data-i="nav_privacy">Privacy</a>
+      <div class="dil"><span class="dil-ikon" aria-hidden="true">🌐</span><select id="dilSec" aria-label="Language"><option value="en">English</option><option value="tr">Türkçe</option><option value="ru">Русский</option><option value="es">Español</option><option value="pt">Português</option><option value="it">Italiano</option><option value="id">Bahasa Indonesia</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="ar">العربية</option><option value="ja">日本語</option><option value="hi">हिन्दी</option></select></div>
     </nav>
   </div>
 </header>
@@ -45,13 +45,12 @@
         <video muted playsinline preload="none"></video>
         <div class="bayrak-ad"></div>
       </div>
-      <p class="bayrak-yazi"><span data-dil="en">Plant your country's flag at the top of the World Leaderboard!</span><span data-dil="tr">Ülkenin bayrağını Dünya Sıralaması'nın zirvesine dik!</span></p>
+      <p class="bayrak-yazi" data-i="flag_text">Plant your country's flag at the top of the World Leaderboard!</p>
     </div>
     <img class="amblem" src="img/amblem_buyuk.webp" alt="Lone Bull Games emblem: a boy and his bull watching the sunset">
     <h1>LONE BULL</h1>
     <p class="alt">GAMES</p>
-    <p class="slogan" data-dil="en">An independent game studio. One developer, one bull, a lot of late nights.</p>
-    <p class="slogan" data-dil="tr">Bağımsız bir oyun stüdyosu. Bir geliştirici, bir boğa ve bolca uykusuz gece.</p>
+    <p class="slogan" data-i="slogan">An independent game studio. One developer, one bull, a lot of late nights.</p>
     <div class="sosyal">
       <a class="sosyal-btn yt" href="https://www.youtube.com/@LoneBullGames" target="_blank" rel="noopener">YouTube</a>
       <a class="sosyal-btn ig" href="https://www.instagram.com/thunderburstgame/" target="_blank" rel="noopener">Instagram</a>
@@ -67,16 +66,15 @@
         <img class="kapak" src="img/thunderburst_kapak.webp" alt="ThunderBurst characters: the Storm Giant, the Desert Fox and the Lava Dragon">
         <div>
           <img class="logo" src="img/thunderburst_logo.webp" alt="ThunderBurst">
-          <p data-dil="en">A fast, electric block puzzle. Clear lines, fill your power core and unleash lightning across the board. Every theme has its own creature and its own special power.</p>
-          <p data-dil="tr">Hızlı ve elektrikli bir blok bulmaca. Satırları patlat, gücünü doldur ve yıldırımı tahtaya indir. Her temanın kendi karakteri ve kendine özel gücü var.</p>
+          <p data-i="tb_desc">A fast, electric block puzzle. Clear lines, fill your power core and unleash lightning across the board. Every theme has its own creature and its own special power.</p>
           <div class="rozetler">
-            <span class="rozet"><span data-dil="en">No forced ads</span><span data-dil="tr">Zorunlu reklam yok</span></span>
-            <span class="rozet"><span data-dil="en">9 living themes</span><span data-dil="tr">9 canlı tema</span></span>
-            <span class="rozet mavi"><span data-dil="en">World leaderboard</span><span data-dil="tr">Dünya sıralaması</span></span>
-            <span class="rozet mavi"><span data-dil="en">12 languages</span><span data-dil="tr">12 dil</span></span>
-            <span class="rozet mor"><span data-dil="en">Online Duel &amp; TI22</span><span data-dil="tr">Online Düello &amp; TI22</span></span>
+            <span class="rozet" data-i="r_ads">No forced ads</span>
+            <span class="rozet" data-i="r_themes">9 living themes</span>
+            <span class="rozet mavi" data-i="r_rank">World leaderboard</span>
+            <span class="rozet mavi" data-i="r_lang">12 languages</span>
+            <span class="rozet mor" data-i="r_online">Online Duel &amp; TI22</span>
           </div>
-          <a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-dil="en">▶ Get it on Google Play</span><span data-dil="tr">▶ Google Play'den indir</span></a>
+          <a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-i="btn_play">▶ Get it on Google Play</span></a>
         </div>
       </div>
     </div>
@@ -84,48 +82,40 @@
 
   <section id="online">
     <div class="kap">
-      <h2><span data-dil="en">3 games in 1: play <span class="vurgu">online</span></span><span data-dil="tr">Tek oyunda 3 oyun: <span class="vurgu">online</span> oyna</span></h2>
+      <h2 data-i="on_h2">3 games in 1: play <span class="vurgu">online</span></h2>
       <div class="online">
         <div class="mod">
-          <div class="mod-video">
-            <video data-dil="en" src="video/duello_en.mp4" poster="video/duello_poster_en.jpg" muted loop playsinline preload="none"></video>
-            <video data-dil="tr" src="video/duello_tr.mp4" poster="video/duello_poster_tr.jpg" muted loop playsinline preload="none"></video>
-          </div>
+          <div class="mod-video"><video data-mod="duello" muted loop playsinline preload="none"></video></div>
           <div class="mod-yazi">
-            <h3><span data-dil="en">⚔️ Duel</span><span data-dil="tr">⚔️ Düello</span></h3>
-            <p data-dil="en">Challenge a friend online, block by block. Place blocks in turns, blast lines, win trophies and climb the leagues. No rival around? Play against a bot.</p>
-            <p data-dil="tr">Arkadaşına karşı online kapış. Sırayla blok koy, satırları patlat, kupa topla ve ligde yüksel. Rakip yoksa bota karşı oyna.</p>
+            <h3 data-i="duel_h3">⚔️ Duel</h3>
+            <p data-i="duel_p">Challenge a friend online, block by block. Place blocks in turns, blast lines, win trophies and climb the leagues. No rival around? Play against a bot.</p>
           </div>
         </div>
         <div class="mod">
-          <div class="mod-video">
-            <video data-dil="en" src="video/ti22_en.mp4" poster="video/ti22_poster_en.jpg" muted loop playsinline preload="none"></video>
-            <video data-dil="tr" src="video/ti22_tr.mp4" poster="video/ti22_poster_tr.jpg" muted loop playsinline preload="none"></video>
-          </div>
+          <div class="mod-video"><video data-mod="ti22" muted loop playsinline preload="none"></video></div>
           <div class="mod-yazi">
-            <h3><span data-dil="en">🃏 TI22</span><span data-dil="tr">🃏 TI22</span></h3>
-            <p data-dil="en">An online card game for 4 players. Sit at a table with rivals from around the world, create a room or join a friend with a code. Two cards left? Hit TI22!</p>
-            <p data-dil="tr">4 kişilik online kart oyunu. Dünyanın dört bir yanından rakiplerle masaya otur, oda kur ya da kodla arkadaşına katıl. 2 kartın mı kaldı? TI22'ye bas!</p>
+            <h3>🃏 TI22</h3>
+            <p data-i="ti22_p">An online card game for 4 players. Sit at a table with rivals from around the world, create a room or join a friend with a code. Two cards left? Hit TI22!</p>
           </div>
         </div>
       </div>
-      <p class="online-alt"><a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-dil="en">▶ Get it on Google Play</span><span data-dil="tr">▶ Google Play'den indir</span></a></p>
+      <p class="online-alt"><a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-i="btn_play">▶ Get it on Google Play</span></a></p>
     </div>
   </section>
 
   <section>
     <div class="kap">
-      <h2><span data-dil="en">Every theme has its own <span class="vurgu">creature</span></span><span data-dil="tr">Her temanın kendi <span class="vurgu">karakteri</span> var</span></h2>
+      <h2 data-i="th_h2">Every theme has its own <span class="vurgu">creature</span></h2>
       <div class="temalar">
-        <div class="tema"><img src="img/tema_zeus.webp" alt="" loading="lazy"><div><span data-dil="en">Lightning Wrath</span><span data-dil="tr">Yıldırım Öfkesi</span><small data-dil="en">The Storm Giant</small><small data-dil="tr">Fırtına Devi</small></div></div>
-        <div class="tema"><img src="img/tema_kum.webp" alt="" loading="lazy"><div><span data-dil="en">Sandstorm</span><span data-dil="tr">Kum Fırtınası</span><small data-dil="en">The Desert Fox</small><small data-dil="tr">Çöl Tilkisi</small></div></div>
-        <div class="tema"><img src="img/tema_volkan.webp" alt="" loading="lazy"><div><span data-dil="en">Volcanic Ash</span><span data-dil="tr">Volkanik Kül</span><small data-dil="en">The Lava Dragon</small><small data-dil="tr">Lav Ejderhası</small></div></div>
-        <div class="tema"><img src="img/tema_panda.webp" alt="" loading="lazy"><div><span data-dil="en">Panda Garden</span><span data-dil="tr">Panda Bahçesi</span><small data-dil="en">The Bamboo Pandas</small><small data-dil="tr">Bambu Pandaları</small></div></div>
-        <div class="tema"><img src="img/tema_kar.webp" alt="" loading="lazy"><div><span data-dil="en">Blizzard</span><span data-dil="tr">Kar Fırtınası</span><small data-dil="en">The Frost Snowman</small><small data-dil="tr">Kardan Adam</small></div></div>
-        <div class="tema"><img src="img/tema_aurora.webp" alt="" loading="lazy"><div><span data-dil="en">Northern Lights</span><span data-dil="tr">Kuzey Işıkları</span><small data-dil="en">The Aurora Wolf</small><small data-dil="tr">Aurora Kurdu</small></div></div>
-        <div class="tema"><img src="img/tema_sakura.webp" alt="" loading="lazy"><div><span data-dil="en">Sakura Storm</span><span data-dil="tr">Sakura Fırtınası</span><small data-dil="en">The Sakura Cat</small><small data-dil="tr">Sakura Kedisi</small></div></div>
-        <div class="tema"><img src="img/img/tema_ari.webp" alt="" loading="lazy"><div><span data-dil="en">Queen Bee</span><span data-dil="tr">Kraliçe Arı</span><small data-dil="en">The Honey Hive Queen</small><small data-dil="tr">Bal Kovanının Kraliçesi</small></div></div>
-        <div class="tema"><img src="img/tema_mavi.webp" alt="" loading="lazy"><div><span data-dil="en">Blue Storm</span><span data-dil="tr">Mavi Fırtına</span><small data-dil="en">The classic</small><small data-dil="tr">Klasik tema</small></div></div>
+        <div class="tema"><img src="img/tema_zeus.webp" alt="" loading="lazy"><div><span data-i="th_zeus">Lightning Wrath</span><small data-i="cr_zeus">The Storm Giant</small></div></div>
+        <div class="tema"><img src="img/tema_kum.webp" alt="" loading="lazy"><div><span data-i="th_kum">Sandstorm</span><small data-i="cr_kum">The Desert Fox</small></div></div>
+        <div class="tema"><img src="img/tema_volkan.webp" alt="" loading="lazy"><div><span data-i="th_volkan">Volcanic Ash</span><small data-i="cr_volkan">The Lava Dragon</small></div></div>
+        <div class="tema"><img src="img/tema_panda.webp" alt="" loading="lazy"><div><span data-i="th_panda">Panda Garden</span><small data-i="cr_panda">The Bamboo Pandas</small></div></div>
+        <div class="tema"><img src="img/tema_kar.webp" alt="" loading="lazy"><div><span data-i="th_kar">Blizzard</span><small data-i="cr_kar">The Frost Snowman</small></div></div>
+        <div class="tema"><img src="img/tema_aurora.webp" alt="" loading="lazy"><div><span data-i="th_aurora">Northern Lights</span><small data-i="cr_aurora">The Aurora Wolf</small></div></div>
+        <div class="tema"><img src="img/tema_sakura.webp" alt="" loading="lazy"><div><span data-i="th_sakura">Sakura Storm</span><small data-i="cr_sakura">The Sakura Cat</small></div></div>
+        <div class="tema"><img src="img/img/tema_ari.webp" alt="" loading="lazy"><div><span data-i="th_ari">Queen Bee</span><small data-i="cr_ari">The Honey Hive Queen</small></div></div>
+        <div class="tema"><img src="img/tema_mavi.webp" alt="" loading="lazy"><div><span data-i="th_mavi">Blue Storm</span><small data-i="cr_mavi">The classic</small></div></div>
       </div>
     </div>
   </section>
@@ -134,19 +124,12 @@
     <div class="kap hikaye">
       <img src="img/amblem_buyuk.webp" alt="A boy and his bull Karabey" loading="lazy">
       <div>
-        <h2 data-dil="en">The <span class="vurgu">story</span></h2>
-        <h2 data-dil="tr"><span class="vurgu">Hikâye</span></h2>
-        <div data-dil="en">
-          <p>Hi! I made ThunderBurst all on my own.</p>
-          <p>I'm a player just like you. I was fed up with ads covering the screen at the most exciting moment of a game. So when I made my own game, I set one rule: nobody who plays it will have to go through that.</p>
-          <p>The game is completely free. The small banner at the bottom of the screen is what I get for my work, and it never interrupts your game. Every other ad is your choice.</p>
-          <p>The name Lone Bull Games comes from my childhood. In my village I had a big, black, mighty bull named Karabey. Everyone kept their distance from him, but when I came close he would rest his head against me. The boy in the logo is me, and the one beside him is Karabey.</p>
-        </div>
-        <div data-dil="tr">
-          <p>Merhaba! ThunderBurst'ü tek başıma yaptım.</p>
-          <p>Ben de senin gibi oyun oynayan biriyim. Oyunun en heyecanlı yerinde ekranı kapatan reklamlardan bezmiştim. Kendi oyunumu yaparken tek bir kural koydum: benim oyunumu oynayan kimse buna maruz kalmayacak.</p>
-          <p>Oyun tamamen ücretsiz. Ekranın altındaki küçük banner emeğimin karşılığı; oyununu asla bölmez. Diğer bütün reklamlar senin seçimin.</p>
-          <p>Lone Bull Games adı çocukluğumdan geliyor. Köyde Karabey adında kara, heybetli bir boğam vardı. Herkes ondan çekinirdi; ben yanına gidince başını bana yaslardı. Logodaki çocuk benim, yanındaki de o.</p>
+        <h2 data-i="st_h2">The <span class="vurgu">story</span></h2>
+        <div>
+          <p data-i="st_p1">Hi! I made ThunderBurst all on my own.</p>
+          <p data-i="st_p2">I'm a player just like you. I was fed up with ads covering the screen at the most exciting moment of a game. So when I made my own game, I set one rule: nobody who plays it will have to go through that.</p>
+          <p data-i="st_p3">The game is completely free. The small banner at the bottom of the screen is what I get for my work, and it never interrupts your game. Every other ad is your choice.</p>
+          <p data-i="st_p4">The name Lone Bull Games comes from my childhood. In my village I had a big, black, mighty bull named Karabey. Everyone kept their distance from him, but when I came close he would rest his head against me. The boy in the logo is me, and the one beside him is Karabey.</p>
         </div>
       </div>
     </div>
@@ -156,18 +139,15 @@
 <footer>
   <div class="kap">
     <span>© 2026 Lone Bull Games</span>
-    <span><a href="privacy.html"><span data-dil="en">Privacy Policy</span><span data-dil="tr">Gizlilik Politikası</span></a></span>
+    <span><a href="privacy.html" data-i="ft_privacy">Privacy Policy</a></span>
     <span><a href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener">Google Play</a> · <a href="https://www.youtube.com/@LoneBullGames" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/thunderburstgame/" target="_blank" rel="noopener">Instagram</a></span>
     <span><a href="mailto:lonebullgames@gmail.com">lonebullgames@gmail.com</a></span>
-    <p class="tesekkur">
-      <span data-dil="en">ThunderBurst is made with the free and open-source <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a> 💙 Many of its sound effects come from the generous creators on <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a>. Thank you! Google Play is a trademark of Google LLC.</span>
-      <span data-dil="tr">ThunderBurst, ücretsiz ve açık kaynaklı <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a> ile yapıldı 💙 Ses efektlerinin çoğu <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a>'deki cömert sanatçılardan. Teşekkürler! Google Play, Google LLC'nin ticari markasıdır.</span>
-    </p>
+    <p class="tesekkur" data-i="ft_thanks">ThunderBurst is made with the free and open-source <a href="https://godotengine.org" target="_blank" rel="noopener">Godot Engine</a> 💙 Many of its sound effects come from the generous creators on <a href="https://pixabay.com" target="_blank" rel="noopener">Pixabay</a>. Thank you! Google Play is a trademark of Google LLC.</p>
   </div>
 </footer>
 
-<script src="dil.js"></script>
-<script src="anim.js?v=20261105b"></script>
-<script src="online.js?v=20261221"></script>
+<script src="dil.js?v=20261221"></script>
+<script src="anim.js?v=20261221"></script>
+<script src="online.js?v=20261221b"></script>
 </body>
 </html>

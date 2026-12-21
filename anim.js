@@ -505,7 +505,12 @@
     ["fr", "France", "Fransa"], ["id", "Indonesia", "Endonezya"], ["es", "Spain", "İspanya"], ["it", "Italy", "İtalya"], ["ru", "Russia", "Rusya"]];
   var v = pano.querySelectorAll("video"), ad = pano.querySelector(".bayrak-ad"), sira = 0, aktif = 0;
   function yukle(el, k) { el.poster = "bayrak/bayrak_" + L[k][0] + ".jpg"; el.src = "bayrak/bayrak_" + L[k][0] + ".mp4"; }
-  function adYaz(k) { ad.innerHTML = '<span data-dil="en">' + L[k][1] + '</span><span data-dil="tr">' + L[k][2] + "</span>"; }
+  function adYaz(k) {
+    var d = (window.lbgDil && window.lbgDil()) || "en", t = d === "tr" ? L[k][2] : L[k][1];
+    try { if (window.Intl && Intl.DisplayNames) t = new Intl.DisplayNames([d], { type: "region" }).of(L[k][0].toUpperCase()) || t; } catch (e) {}
+    ad.textContent = t; ad.setAttribute("data-k", k);
+  }
+  document.addEventListener("dilDegisti", function () { var k = +ad.getAttribute("data-k"); if (k >= 0) adYaz(k); });
   function oynat(el) { try { var p = el.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
   yukle(v[0], 0); adYaz(0);
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
