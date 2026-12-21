@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lone Bull Games</title>
-<meta name="description" content="Lone Bull Games is an independent game studio. Our first game ThunderBurst is a block puzzle with nine living themes, each with its own creature. No forced ads.">
+<meta name="description" content="Lone Bull Games is an independent game studio. Our first game ThunderBurst is a block puzzle with nine living themes, an online Duel mode and TI22, an online card game for 4 players. No forced ads.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <meta name="theme-color" content="#0b0812">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lone Bull Games">
 <meta property="og:title" content="Lone Bull Games – ThunderBurst">
-<meta property="og:description" content="A fast, electric block puzzle with 9 living themes and a world leaderboard. No forced ads. Now on Google Play.">
+<meta property="og:description" content="Block puzzle, online Duel and TI22 card game in one. 12 languages, no forced ads. Free on Google Play.">
 <meta property="og:url" content="https://lonebullgames.github.io/">
 <meta property="og:image" content="https://lonebullgames.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css?v=20261105b">
+<link rel="stylesheet" href="style.css?v=20261221">
 </head>
 <body>
 <canvas id="gok" aria-hidden="true"></canvas>
@@ -27,6 +27,7 @@
     <a class="marka" href="./"><img src="img/amblem_buyuk.webp" alt=""><span>LONE <b>BULL</b> GAMES</span></a>
     <nav class="menu">
       <a class="gizle" href="#thunderburst">ThunderBurst</a>
+      <a class="gizle" href="#online"><span data-dil="en">Online</span><span data-dil="tr">Online</span></a>
       <a class="gizle" href="#hikaye"><span data-dil="en">Story</span><span data-dil="tr">Hikâye</span></a>
       <a href="privacy.html"><span data-dil="en">Privacy</span><span data-dil="tr">Gizlilik</span></a>
       <div class="dil"><button data-sec="en">EN</button><button data-sec="tr">TR</button></div>
@@ -73,10 +74,42 @@
             <span class="rozet"><span data-dil="en">9 living themes</span><span data-dil="tr">9 canlı tema</span></span>
             <span class="rozet mavi"><span data-dil="en">World leaderboard</span><span data-dil="tr">Dünya sıralaması</span></span>
             <span class="rozet mavi"><span data-dil="en">12 languages</span><span data-dil="tr">12 dil</span></span>
+            <span class="rozet mor"><span data-dil="en">Online Duel &amp; TI22</span><span data-dil="tr">Online Düello &amp; TI22</span></span>
           </div>
           <a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-dil="en">▶ Get it on Google Play</span><span data-dil="tr">▶ Google Play'den indir</span></a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="online">
+    <div class="kap">
+      <h2><span data-dil="en">3 games in 1: play <span class="vurgu">online</span></span><span data-dil="tr">Tek oyunda 3 oyun: <span class="vurgu">online</span> oyna</span></h2>
+      <div class="online">
+        <div class="mod">
+          <div class="mod-video">
+            <video data-dil="en" src="video/duello_en.mp4" poster="video/duello_poster_en.jpg" muted loop playsinline preload="none"></video>
+            <video data-dil="tr" src="video/duello_tr.mp4" poster="video/duello_poster_tr.jpg" muted loop playsinline preload="none"></video>
+          </div>
+          <div class="mod-yazi">
+            <h3><span data-dil="en">⚔️ Duel</span><span data-dil="tr">⚔️ Düello</span></h3>
+            <p data-dil="en">Challenge a friend online, block by block. Place blocks in turns, blast lines, win trophies and climb the leagues. No rival around? Play against a bot.</p>
+            <p data-dil="tr">Arkadaşına karşı online kapış. Sırayla blok koy, satırları patlat, kupa topla ve ligde yüksel. Rakip yoksa bota karşı oyna.</p>
+          </div>
+        </div>
+        <div class="mod">
+          <div class="mod-video">
+            <video data-dil="en" src="video/ti22_en.mp4" poster="video/ti22_poster_en.jpg" muted loop playsinline preload="none"></video>
+            <video data-dil="tr" src="video/ti22_tr.mp4" poster="video/ti22_poster_tr.jpg" muted loop playsinline preload="none"></video>
+          </div>
+          <div class="mod-yazi">
+            <h3><span data-dil="en">🃏 TI22</span><span data-dil="tr">🃏 TI22</span></h3>
+            <p data-dil="en">An online card game for 4 players. Sit at a table with rivals from around the world, create a room or join a friend with a code. Two cards left? Hit TI22!</p>
+            <p data-dil="tr">4 kişilik online kart oyunu. Dünyanın dört bir yanından rakiplerle masaya otur, oda kur ya da kodla arkadaşına katıl. 2 kartın mı kaldı? TI22'ye bas!</p>
+          </div>
+        </div>
+      </div>
+      <p class="online-alt"><a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-dil="en">▶ Get it on Google Play</span><span data-dil="tr">▶ Google Play'den indir</span></a></p>
     </div>
   </section>
 
@@ -135,5 +168,6 @@
 
 <script src="dil.js"></script>
 <script src="anim.js?v=20261105b"></script>
+<script src="online.js?v=20261221"></script>
 </body>
 </html>
