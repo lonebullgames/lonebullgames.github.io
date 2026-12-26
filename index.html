@@ -4,19 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lone Bull Games</title>
-<meta name="description" content="Lone Bull Games is an independent game studio. Our first game ThunderBurst is a block puzzle with nine living themes, an online Duel mode and TI22, an online card game for 4 players. No forced ads.">
+<meta name="description" content="Lone Bull Games is an independent game studio. Our first game ThunderBurst is a block puzzle with nine living themes, an online Duel mode, TI22 (an online card game for 4 players) and Okey 101, the classic tile game for 4 players. No forced ads.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <meta name="theme-color" content="#0b0812">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lone Bull Games">
 <meta property="og:title" content="Lone Bull Games – ThunderBurst">
-<meta property="og:description" content="Block puzzle, online Duel and TI22 card game in one. 12 languages, no forced ads. Free on Google Play.">
+<meta property="og:description" content="Block puzzle, online Duel, TI22 card game and Okey 101 in one. 12 languages, no forced ads. Free on Google Play.">
 <meta property="og:url" content="https://lonebullgames.github.io/">
 <meta property="og:image" content="https://lonebullgames.github.io/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css?v=20261221b">
+<style>
+/* Okey 101: Düello ve TI22'nin altında, tam genişlikte yatay kart */
+.mod-genis { grid-column: 1 / -1; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); border-color: rgba(255, 200, 90, 0.4); }
+.mod-resim { border-radius: 16px; overflow: hidden; background: #0d0918; box-shadow: 0 8px 30px rgba(255, 190, 80, 0.25); }
+.mod-resim img { width: 100%; height: auto; display: block; }
+@media (max-width: 820px) { .mod-genis { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <canvas id="gok" aria-hidden="true"></canvas>
@@ -72,7 +79,7 @@
             <span class="rozet" data-i="r_themes">9 living themes</span>
             <span class="rozet mavi" data-i="r_rank">World leaderboard</span>
             <span class="rozet mavi" data-i="r_lang">12 languages</span>
-            <span class="rozet mor" data-i="r_online">Online Duel &amp; TI22</span>
+            <span class="rozet mor" data-i="r_online">Online Duel, TI22 &amp; Okey 101</span>
           </div>
           <a class="dugme" href="https://play.google.com/store/apps/details?id=com.thunderburst.game" target="_blank" rel="noopener"><span data-i="btn_play">▶ Get it on Google Play</span></a>
         </div>
@@ -82,7 +89,7 @@
 
   <section id="online">
     <div class="kap">
-      <h2 data-i="on_h2">3 games in 1: play <span class="vurgu">online</span></h2>
+      <h2 data-i="on_h2">4 games in 1: play <span class="vurgu">online</span></h2>
       <div class="online">
         <div class="mod">
           <div class="mod-video"><video data-mod="duello" muted loop playsinline preload="none"></video></div>
@@ -96,6 +103,13 @@
           <div class="mod-yazi">
             <h3>🃏 TI22</h3>
             <p data-i="ti22_p">An online card game for 4 players. Sit at a table with rivals from around the world, create a room or join a friend with a code. Two cards left? Hit TI22!</p>
+          </div>
+        </div>
+        <div class="mod mod-genis">
+          <div class="mod-resim"><img src="okey_101.webp" alt="Okey 101 table in ThunderBurst" loading="lazy" width="1688" height="714"></div>
+          <div class="mod-yazi">
+            <h3>🀄 Okey 101</h3>
+            <p data-i="okey_p">The classic tile game for 4 players. Open a table in the lobby, sit at a private table with a code or invite your friends. Solo or in teams, Classic or High-Penalty 101 with Fresh Mode. Send reactions and order a round of tea for the table ☕ No money, no chips: just points.</p>
           </div>
         </div>
       </div>
@@ -146,7 +160,7 @@
   </div>
 </footer>
 
-<script src="dil.js?v=20261221"></script>
+<script src="dil.js?v=20261227"></script>
 <script src="anim.js?v=20261221"></script>
 <script src="online.js?v=20261221b"></script>
 </body>
